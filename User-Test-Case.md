@@ -1,7 +1,7 @@
 ## Test Case for Users
 ---------
 
-Title: Search Tomato
+Title: Search Tomato  
 Description: A user should be able to successfully search for the ingredient tomato.
 Precondition: The user must access the BitFridge website.
 Assumption: a supported browser is being used.
