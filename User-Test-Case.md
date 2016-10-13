@@ -2,30 +2,30 @@
 ---------
 
 Title: Search Tomato  
-Description: A user should be able to successfully search for the ingredient tomato.
-Precondition: The user must access the BitFridge website.
-Assumption: a supported browser is being used.
-Test Steps:
-1.	Navigate to BitFridge website;
-2.	User click the BItFridge search bat;
-3.	User type in Tomato
-4.	Suggestions of tomato will appear.
-Expected Result: A suggestion list with tomato icons will appear.
-
-Title: Add Tomato to Fridge
-Description: A user should be able to successfully add the ingredient tomato to the Fridge.
-Precondition: the user must navigate to the browser beforehand.
-Assumption: a supported browser is being used.
-Test Steps:
-1.	Navigate to BitFridge website.
-2.	Click the search bar;
-3.	Type in Tomato;
-4.	Click the icon
-5.	It will appear in the shopping list of the user (Fridge)
-Expected Result: A list of added ingredients will appear inside the shopping cart.
-
-Title: Delete Tomato from Fridge
-Description: A user should be able to successfully delete the ingredient tomato.
+Description: A user should be able to successfully search for the ingredient tomato.     
+Precondition: The user must access the BitFridge website.      
+Assumption: a supported browser is being used.     
+Test Steps:     
+1.	Navigate to BitFridge website;       
+2.	User click the BItFridge search bar;            
+3.	User type in Tomatol;      
+4.	Suggestions of tomato will appear.         
+Expected Result: A suggestion list with tomato icons will appear.        
+              
+Title: Add Tomato to Fridge       
+Description: A user should be able to successfully add the ingredient tomato to the Fridge.     
+Precondition: the user must navigate to the browser beforehand.    
+Assumption: a supported browser is being used.    
+Test Steps:  
+1.	Navigate to BitFridge website;    
+2.	Click the search bar;   
+3.	Type in Tomato;   
+4.	Click the icon;        
+5.	It will appear in the shopping list of the user (Fridge).    
+Expected Result: A list of added ingredients will appear inside the shopping cart.   
+    
+Title: Delete Tomato from Fridge    
+Description: A user should be able to successfully delete the ingredient tomato.    
 Precondition: the user must navigate to the BitFridge browser.
 Assumption: a supported browser is being used.
 Test Steps:
