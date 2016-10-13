@@ -1,6 +1,3 @@
-# BitFridge
-
-----------
 ## Test Case for Users
 ---------
 
